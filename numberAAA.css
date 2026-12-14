@@ -248,7 +248,7 @@ img {
 ul {
   position: fixed;
   display: block;
-  margin-left: -200px;
+  margin-left: -100px;
   margin-top: -6vw;
   z-index: 3;
 }
