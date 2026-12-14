@@ -35,7 +35,7 @@ html {
     width: 100%;
     max-width: 100%;
     overflow-x: hidden;
-    background-color: #98FB98;
+    background-color: skyblue;
   }     
     
 *{
@@ -84,7 +84,7 @@ li:hover  {
 #two {background-color:#E9967A;}
 #three {background-color:#FFB6C1;}
 #four {background-color:#DB7093;}
-#five {background-color:##20B2AA;}
+#five {background-color:#20B2AA;}
 
 section {
   position: relative;
@@ -227,7 +227,7 @@ img {
 }
 
 #one2 {
-  background: linear-gradient(to bottom right, #CD5C5C, #008080);
+  background: linear-gradient(to bottom right, #CD5C5C, #E9967A);
 }
 
 .poster {
@@ -281,7 +281,7 @@ li:hover  {
 #two {background-color:#E9967A;}
 #three {background-color:#FFB6C1;}
 #four {background-color:#DB7093;}
-#five {background-color:##20B2AA;}
+#five {background-color:#20B2AA;}
 
 section {
   position: relative;
@@ -428,7 +428,7 @@ img {
 }
 
 #one2 {
-  background: linear-gradient(to bottom right, #CD5C5C, #008080);
+  background: linear-gradient(to bottom right, #CD5C5C, #E9967A);
 }
 
 .poster {
